@@ -1,0 +1,6 @@
+@HelpDeskSaas_HostAddress = http://localhost:5240
+
+GET {{HelpDeskSaas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
